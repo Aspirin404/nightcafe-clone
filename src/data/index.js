@@ -189,15 +189,16 @@ export const EXAMPLE_PROMPTS = [
   '🍄 Ancient forest with glowing bioluminescent mushrooms and fairy lights',
 ]
 
-export const CREATE_MODELS = [
-  { name:'Nano Banana 2', pro: false },
-  { name:'Flux 2 Dev',    pro: false },
-  { name:'DALL·E 3',      pro: true  },
-  { name:'Ideogram 3',    pro: true  },
-  { name:'HiDream',       pro: true  },
-  { name:'GPT Image 1.5', pro: true  },
-  { name:'SDXL',          pro: false },
-  { name:'Flux 2 Klein',  pro: false },
+export const IMAGE_MODELS = [
+  { name:'Seedream 4.5',    modelId:'doubao/seedream-4.5',                      pro: false },
+  { name:'Nano Banana 2',   modelId:'google/gemini-3.1-flash-image-preview',    pro: false },
+  { name:'Nano Banana Pro',  modelId:'google/gemini-3-pro-image-preview',        pro: true  },
+]
+
+export const VIDEO_MODELS = [
+  { name:'Seedance 1.0 Pro', modelId:'doubao/seedance-1.0-pro', pro: false },
+  { name:'Sora2',            modelId:'openai/sora-2',           pro: true  },
+  { name:'Veo 3.1',          modelId:'google/veo-3.1',          pro: true  },
 ]
 
 export const STYLE_PRESETS = ['None','Photo','Anime','Oil Paint','Watercolor','Cyberpunk']
@@ -210,3 +211,6 @@ export const CREATE_MODES = [
   { id:'img2img',   label:'🔄 Image to Image'  },
   { id:'upscale',   label:'⬆️ Upscale'         },
 ]
+
+// Keep backward compat
+export const CREATE_MODELS = IMAGE_MODELS
