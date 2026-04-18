@@ -18,7 +18,7 @@ const PROMPT_PLACEHOLDERS = {
 const IMAGE_RATIOS = ['1:1','4:3','3:4','16:9','9:16']
 const VIDEO_RATIOS = ['16:9','9:16','1:1','4:3','3:4']
 const VIDEO_DURATIONS = [2, 4, 6, 8, 10, 12]
-const RESOLUTIONS = ['1k','2k','4k']
+const RESOLUTIONS = ['2k','4k']
 
 export default function Create() {
   const showToast  = useToast()
